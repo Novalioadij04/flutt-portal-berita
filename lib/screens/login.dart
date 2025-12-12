@@ -65,7 +65,11 @@ class _LoginScreenState extends State<LoginScreen>
           gradient: LinearGradient(
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
-            colors: [Colors.blue.shade700, Colors.blue.shade500, Colors.blue.shade300],
+            colors: [
+              Colors.deepOrange.shade700,
+              Colors.orange.shade600,
+              Colors.amber.shade400,
+            ],
           ),
         ),
         child: FadeTransition(
@@ -112,9 +116,9 @@ class _LoginScreenState extends State<LoginScreen>
                   const SizedBox(height: 8),
                   Text(
                     'Selamat Datang Kembali',
-                    style: Theme.of(
-                      context,
-                    ).textTheme.bodyMedium?.copyWith(color: const Color.fromARGB(179, 193, 233, 247)),
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: const Color.fromARGB(179, 193, 233, 247),
+                    ),
                   ),
                   const SizedBox(height: 40),
                   // Form Card
@@ -138,7 +142,7 @@ class _LoginScreenState extends State<LoginScreen>
                           TextFormField(
                             controller: _email,
                             decoration: InputDecoration(
-                              labelText: 'Email',
+                              labelText: 'Masukan Email',
                               hintText: 'masukkan email anda',
                               prefixIcon: Icon(
                                 Icons.email_rounded,
@@ -157,7 +161,12 @@ class _LoginScreenState extends State<LoginScreen>
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 borderSide: BorderSide(
-                                  color: const Color.fromARGB(179, 193, 233, 247),
+                                  color: const Color.fromARGB(
+                                    179,
+                                    193,
+                                    233,
+                                    247,
+                                  ),
                                   width: 2,
                                 ),
                               ),
@@ -182,11 +191,11 @@ class _LoginScreenState extends State<LoginScreen>
                             controller: _password,
                             obscureText: _obscurePassword,
                             decoration: InputDecoration(
-                              labelText: 'Password',
+                              labelText: 'Masukan Password',
                               hintText: 'masukkan password anda',
                               prefixIcon: Icon(
                                 Icons.lock_rounded,
-                               color: const Color.fromARGB(179, 193, 233, 247),
+                                color: const Color.fromARGB(179, 193, 233, 247),
                               ),
                               suffixIcon: GestureDetector(
                                 onTap: () => setState(
@@ -196,7 +205,12 @@ class _LoginScreenState extends State<LoginScreen>
                                   _obscurePassword
                                       ? Icons.visibility_off
                                       : Icons.visibility,
-                                  color: const Color.fromARGB(179, 193, 233, 247),
+                                  color: const Color.fromARGB(
+                                    179,
+                                    193,
+                                    233,
+                                    247,
+                                  ),
                                 ),
                               ),
                               border: OutlineInputBorder(
@@ -212,7 +226,12 @@ class _LoginScreenState extends State<LoginScreen>
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 borderSide: BorderSide(
-                                  color: const Color.fromARGB(179, 193, 233, 247),
+                                  color: const Color.fromARGB(
+                                    179,
+                                    193,
+                                    233,
+                                    247,
+                                  ),
                                   width: 2,
                                 ),
                               ),
@@ -235,7 +254,12 @@ class _LoginScreenState extends State<LoginScreen>
                             child: ElevatedButton(
                               onPressed: _loading ? null : _submit,
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: const Color.fromARGB(255, 147, 179, 197),
+                                backgroundColor: const Color.fromARGB(
+                                  255,
+                                  147,
+                                  179,
+                                  197,
+                                ),
                                 disabledBackgroundColor: Colors.grey.shade300,
                                 shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(12),

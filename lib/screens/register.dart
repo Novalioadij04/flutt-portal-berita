@@ -82,9 +82,9 @@ class _RegisterScreenState extends State<RegisterScreen>
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
             colors: [
-              Colors.blue.shade800,
-              Colors.blue.shade600,
-              Colors.blue.shade400,
+              Colors.deepOrange.shade700,
+              Colors.orange.shade600,
+              Colors.amber.shade400,
             ],
           ),
         ),

@@ -62,7 +62,10 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Tambah Berita')),
+      appBar: AppBar(
+        title: const Text('Tambah Berita'),
+        backgroundColor: Colors.deepOrange.shade700,
+      ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Form(
@@ -71,9 +74,23 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
             children: [
               TextFormField(
                 controller: _titleController,
-                decoration: const InputDecoration(
+                decoration: InputDecoration(
                   labelText: 'Judul',
-                  border: OutlineInputBorder(),
+                  labelStyle: TextStyle(color: Colors.deepOrange.shade600),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(color: Colors.deepOrange.shade300),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: Colors.deepOrange.shade600,
+                      width: 2,
+                    ),
+                  ),
                 ),
                 validator: (v) =>
                     v == null || v.trim().isEmpty ? 'Judul wajib diisi' : null,
@@ -81,9 +98,23 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
               const SizedBox(height: 12),
               TextFormField(
                 controller: _contentController,
-                decoration: const InputDecoration(
+                decoration: InputDecoration(
                   labelText: 'Isi',
-                  border: OutlineInputBorder(),
+                  labelStyle: TextStyle(color: Colors.deepOrange.shade600),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(color: Colors.deepOrange.shade300),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: Colors.deepOrange.shade600,
+                      width: 2,
+                    ),
+                  ),
                 ),
                 validator: (v) => v == null || v.trim().isEmpty
                     ? 'Isi berita wajib diisi'
@@ -94,9 +125,23 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
               const SizedBox(height: 12),
               TextFormField(
                 controller: _imageController,
-                decoration: const InputDecoration(
+                decoration: InputDecoration(
                   labelText: 'URL Gambar (opsional)',
-                  border: OutlineInputBorder(),
+                  labelStyle: TextStyle(color: Colors.deepOrange.shade600),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(color: Colors.deepOrange.shade300),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: Colors.deepOrange.shade600,
+                      width: 2,
+                    ),
+                  ),
                 ),
                 keyboardType: TextInputType.url,
               ),
@@ -106,6 +151,13 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
                 height: 48,
                 child: ElevatedButton(
                   onPressed: _loading ? null : _submit,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.deepOrange.shade600,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    elevation: 4,
+                  ),
                   child: _loading
                       ? const SizedBox(
                           width: 20,
@@ -115,7 +167,13 @@ class _AddNewsScreenState extends State<AddNewsScreen> {
                             color: Colors.white,
                           ),
                         )
-                      : const Text('Tambah Berita'),
+                      : const Text(
+                          'Tambah Berita',
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                 ),
               ),
             ],
